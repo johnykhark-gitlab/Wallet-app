@@ -17,7 +17,8 @@ builder.Services.AddScoped<JwtService>();
 var key = builder.Configuration["Jwt:Key"]
     ?? throw new Exception("JWT Key missing in configuration");
 
-// 🔐 AUTH
+
+
 builder.Services.AddAuthentication(options =>
 {
     options.DefaultAuthenticateScheme = "Bearer";
